@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./scripts.js" defer></script>
+</head>
+<body>
+    <div class="main">
+        <div class="header">
+            <div>Library of the Odinites</div>
+            <button>+</button>
+        </div>
+        <div class="libraryGrid">
+        </div>
+        <dialog>
+            <form>
+                <p>
+                    <label for="title">Title</label>
+                    <input name="title" id="title">
+                </p>
+                <p>
+                    <label for="author">Author</label>
+                    <input name="author" id="author">
+                </p>
+                <p>
+                    <label for="pages">Page Count</label>
+                    <input name="pages" type="number" id="pages">
+                </p>
+                <p>
+                    <label for="read">Read</label>
+                    <input name="read" type="checkbox" id="read" value="">
+                </p>
+                <button type="button" formmethod="dialog" class="cancel">Cancel</button>
+                <button formmethod="dialog" class="submit">Submit</button>
+            </form>
+        </dialog>
+    </div class="main">
+</body>
+</html>
